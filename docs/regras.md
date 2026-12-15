@@ -4,7 +4,7 @@
 
 ## 1. O que é o jogo
 
-É um jogo de blefe com palavras para **3 ou mais jogadores**. Em cada rodada aparece uma **palavra estranha**, que existe no português mas que quase ninguém conhece. Cada jogador inventa uma **definição falsa** para ela, tentando fazer com que pareça verdadeira. Depois, todas as definições aparecem misturadas com a **definição verdadeira**, e cada jogador vota na que acha que é a certa.
+É um jogo de blefe com palavras para **3 a 10 jogadores**. Em cada rodada aparece uma **palavra estranha**, que existe no português mas que quase ninguém conhece. Cada jogador inventa uma **definição falsa** para ela, tentando fazer com que pareça verdadeira. Depois, todas as definições aparecem misturadas com a **definição verdadeira**, e cada jogador vota na que acha que é a certa.
 
 Ganha pontos quem **descobre a definição verdadeira** e quem **engana os outros** com a própria definição. **Vence quem tiver mais pontos** ao fim da última rodada.
 
@@ -19,7 +19,56 @@ O segredo do jogo não é saber o significado das palavras, porque quase ningué
 - **Cédula de votação:** a lista de todas as definições da rodada, embaralhadas e identificadas por letras (A, B, C...).
 - **Painel de confirmação:** mostra quais jogadores já escreveram e quais já votaram, sem mostrar o que escreveram ou em quem votaram.
 - **Placar:** os pontos de cada jogador, somados rodada a rodada.
-- **Apresentador:** sorteia a palavra, monta a cédula, conduz a votação e conta os pontos. Na versão digital, esse papel é do próprio sistema.
+- **Apresentador:** sorteia a palavra, monta a cédula, conduz a votação e conta os pontos. Na versão digital, esse papel é do próprio sistema, e o **dono da sala** controla o ritmo da revelação.
+
+---
+
+## 2.1 Formato da versão digital
+
+### Sala e celulares
+
+- O jogo é **online** e jogado **só no celular**, cada jogador no seu. Não há tela compartilhada: cada celular mostra a palavra, a cédula e a revelação.
+- Um jogador **cria a sala** e se torna o **dono da sala**. O jogo gera um **código de 4 letras** (sem letras que se confundem, como O e I) e um **link de convite**.
+- Os outros jogadores **entram na sala** digitando o código ou abrindo o link.
+- A sala aceita de **3 a 10 jogadores**. Com 10, novas entradas são recusadas com o aviso "sala cheia".
+- Só é possível entrar **antes de a partida começar**. Depois disso, só volta quem já estava na sala (ver "Quedas e reconexão").
+- O jogo precisa de **internet** durante toda a partida. Não há login: ninguém cria conta.
+
+### Identificação
+
+- Ao entrar, cada jogador digita um **nome** (até 12 caracteres) e escolhe um **avatar**.
+- Há **12 avatares**. Dois jogadores não podem ter o mesmo avatar nem o mesmo nome (sem diferenciar maiúsculas e acentos).
+
+### Sala de espera
+
+- Todos veem a lista de quem já entrou, com nome e avatar.
+- O dono escolhe o **número de rodadas: 5, 15 ou 30**.
+- O dono toca em **COMEÇAR** quando houver pelo menos 3 jogadores. Antes disso, o botão fica bloqueado.
+- O dono pode **remover** um jogador da sala de espera.
+
+### Durante a partida
+
+- **Escrita e votação** avançam sozinhas quando todos confirmam. O painel de confirmação aparece em todos os celulares.
+- Na **revelação**, o dono toca em **PRÓXIMO** para passar de um passo ao outro (votos, autores, verdadeira, pontos, placar). Os outros celulares acompanham ao mesmo tempo, sem botão.
+- Depois do placar, o dono toca em **PRÓXIMA RODADA**.
+- Não há ajudas nem poderes.
+- O tamanho das letras da cédula **se adapta ao número de opções**: com poucas definições, o texto fica maior; com muitas, menor, sempre legível e sem rolar a tela quando possível.
+
+### Quedas e reconexão
+
+- Cada celular guarda quem é o jogador. Se a página fechar, recarregar ou o celular bloquear, ao abrir o jogo de novo o jogador **volta automaticamente** para a partida, no ponto em que ela está.
+- Se trocar de aparelho ou limpar o navegador, o jogador entra de novo com o **código da sala e o mesmo nome**, e recupera o seu lugar e os seus pontos.
+- O painel de confirmação mostra quem está **desconectado**.
+- A partida **espera** os desconectados. Se alguém demorar para voltar, o dono pode tocar em **SEGUIR SEM ELE**: na escrita, o jogador fica sem definição na rodada; na votação, fica sem voto. Ele continua na partida e joga normalmente quando voltar.
+- O dono pode **remover** um jogador durante a partida. Os pontos dele deixam de aparecer no placar.
+- Se a partida ficar com **menos de 3 jogadores**, ela é encerrada e vai direto para o resultado final com os pontos até ali.
+- Se o **dono** ficar desconectado por mais de 30 segundos, o papel de dono passa automaticamente para o próximo jogador, pela ordem de entrada. Se o dono original voltar, ele recupera o papel.
+
+### Fim da partida
+
+- O dono pode **ENCERRAR A PARTIDA** a qualquer momento; o jogo vai direto para o resultado final.
+- No resultado final, o dono pode tocar em **JOGAR DE NOVO**: a mesma sala e os mesmos jogadores começam uma partida nova, com pontos zerados e palavras que ainda não saíram naquela sala.
+- Uma sala sem atividade por **24 horas** é apagada.
 
 ---
 
@@ -55,7 +104,7 @@ Todos os jogadores participam de todas as fases. Não existe "vez" de um jogador
   - "VASILHA DE BARRO USADA PARA GUARDAR ÁGUA"
   - "PESSOA QUE NÃO GOSTA DE TRABALHAR"
   - "ATO DE MEXER A TERRA ANTES DO PLANTIO"
-- A definição deve ter **até 120 caracteres** e não pode ficar em branco.
+- A definição deve ter **até 120 caracteres** e não pode ficar em branco. Só fica sem definição quem estiver desconectado e o dono decidir seguir sem ele.
 - Quando termina, o jogador **confirma** a definição. Depois de confirmada, ela **não pode ser mudada**.
 - O **painel de confirmação** mostra a todos quem já confirmou e quem ainda está escrevendo.
 - A votação começa **automaticamente quando todos tiverem confirmado**.
@@ -90,6 +139,8 @@ O **conteúdo** das definições não é alterado: as palavras escolhidas, a ord
 
 - Se dois ou mais jogadores escreverem **exatamente a mesma definição** (sem diferenciar maiúsculas e acentos), ela aparece **uma vez só** na cédula. Cada voto que ela receber dá ponto **a todos os autores**.
 - Definições **parecidas, mas não iguais**, aparecem separadas.
+- Se a definição de um jogador for **exatamente igual à verdadeira**, ela aparece uma vez só e conta como a verdadeira: quem votar nela ganha 2 pontos, e o autor não ganha pontos por esses votos. O autor não pode votar nela, como em qualquer definição sua.
+- Um jogador nunca pode votar numa opção da qual é autor, mesmo que ela tenha sido escrita também por outra pessoa.
 
 ---
 
@@ -233,3 +284,17 @@ Estas regras foram definidas por bom senso ou combinadas depois e podem ser revi
 8. **Limite de 120 caracteres** por definição, e ela não pode ficar em branco.
 9. **Desempate** por votos na verdadeira, depois por votos recebidos, depois vitória dividida.
 10. **Mínimo de 3 jogadores**, porque com 2 cada um só poderia receber um voto e o blefe perde a graça.
+11. **Online, só no celular, com sala por código**, usando Firebase. *(combinado)*
+12. **Máximo de 10 jogadores**, com o texto da cédula se adaptando ao número de opções. *(combinado)*
+13. **Nome + avatar único**, com 12 avatares (9 existentes e 3 novos). *(combinado)*
+14. **Dono da sala** escolhe as rodadas, começa a partida e avança a revelação. *(combinado)*
+15. **Sem ajudas nem poderes.** *(combinado)*
+16. **Celular em pé, layout fluido.** *(combinado)*
+17. **Entrada só antes de começar;** depois, só reconexão de quem já estava.
+18. **Reconexão automática** pelo próprio celular, ou pelo código + mesmo nome em outro aparelho.
+19. **SEGUIR SEM ELE:** o dono pode destravar uma fase quando alguém cair.
+20. **Dono substituto** se o dono cair por mais de 30 segundos.
+21. **Partida encerrada** se ficar com menos de 3 jogadores.
+22. **Definição igual à verdadeira** conta como a verdadeira, sem ponto para o autor.
+23. **Nome com até 12 caracteres**, sem nomes repetidos na sala.
+24. **Sala apagada** depois de 24 horas sem atividade.
