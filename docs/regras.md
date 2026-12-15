@@ -131,7 +131,7 @@ Para que ninguém descubra de quem é cada definição pela forma de escrever, *
 - **todas as letras em maiúsculas**, inclusive a verdadeira;
 - **sem ponto final** nem outro sinal de pontuação no fim;
 - espaços repetidos, e espaços no começo e no fim, são removidos;
-- todas usam a **mesma fonte**, de letras maiúsculas e largura uniforme, para que o tamanho e o desenho das letras não deem pistas.
+- todas usam a **mesma fonte e o mesmo tamanho**, sempre em maiúsculas, para que o desenho das letras não dê pistas.
 
 O **conteúdo** das definições não é alterado: as palavras escolhidas, a ordem e os eventuais erros de digitação continuam como o jogador escreveu. A definição verdadeira também é escrita de forma simples, no mesmo tamanho das outras, para não se destacar.
 
