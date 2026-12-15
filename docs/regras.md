@@ -145,7 +145,7 @@ A revelação acontece nesta ordem, para criar suspense:
 
 ## 11. Partida e vitória
 
-- A partida tem um **número de rodadas escolhido antes de começar**, entre **10 e 15**. Cada rodada usa uma palavra.
+- Antes de começar, escolhe-se o **número de rodadas** da partida: **5** (curta), **15** (média) ou **30** (longa). Cada rodada usa uma palavra.
 - Ao fim da última rodada, **vence quem tiver mais pontos**.
 - **Empate no total de pontos:** vence, entre os empatados, quem tiver **votado na definição verdadeira mais vezes**. Se o empate continuar, vence quem **enganou mais vezes** (recebeu mais votos no total). Se ainda assim houver empate, a vitória é **dividida**.
 
@@ -191,7 +191,7 @@ Ana, Bruno e Carla jogam. A palavra é **ALMOTOLIA**.
 ```
 Estado da partida
   jogadores[]: { id, nome, pontos, acertos, enganados }
-  totalRodadas: 10..15
+  totalRodadas: 5 | 15 | 30
   rodada: número
   palavrasUsadas: conjunto de ids
 
@@ -227,7 +227,7 @@ Estas regras foram definidas por bom senso ou combinadas depois e podem ser revi
 2. **Sem pontuação por escrever o significado certo:** a definição entra na cédula como qualquer outra. *(combinado)*
 3. **Padronização total da cédula:** tudo em maiúsculas, sem pontuação final, com a mesma fonte. *(combinado)*
 4. **Sem tempo para escrever nem para votar;** cada fase avança quando todos confirmam, com painel mostrando quem já fez. *(combinado)*
-5. **Partida de 10 a 15 rodadas.** *(combinado)*
+5. **Número de rodadas escolhido antes da partida: 5, 15 ou 30.** *(combinado)*
 6. **Erros de digitação não são corrigidos**, para não mudar o conteúdo escrito pelo jogador.
 7. **Definições idênticas** aparecem uma vez e dão ponto a todos os autores.
 8. **Limite de 120 caracteres** por definição, e ela não pode ficar em branco.
