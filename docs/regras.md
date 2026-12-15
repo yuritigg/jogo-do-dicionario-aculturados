@@ -14,7 +14,7 @@ O segredo do jogo não é saber o significado das palavras, porque quase ningué
 
 ## 2. Componentes
 
-- **Banco de palavras:** palavras reais e pouco conhecidas do português, cada uma com a sua **definição verdadeira**, escrita de forma curta, no estilo de dicionário.
+- **Banco de palavras:** palavras reais e pouco conhecidas do português, cada uma com a sua **definição verdadeira**, escrita de forma curta, no estilo de dicionário, além da classe gramatical e de um tema. Detalhes e guia de escrita em `docs/banco-de-palavras.md`.
 - **Área de escrita:** onde cada jogador escreve a sua definição em segredo.
 - **Cédula de votação:** a lista de todas as definições da rodada, embaralhadas e identificadas por letras (A, B, C...).
 - **Painel de confirmação:** mostra quais jogadores já escreveram e quais já votaram, sem mostrar o que escreveram ou em quem votaram.
@@ -188,7 +188,7 @@ A revelação acontece nesta ordem, para criar suspense:
 
 1. **Votos:** para cada definição da cédula, aparecem os votos que ela recebeu (quem votou nela).
 2. **Autores:** cada definição falsa mostra quem a escreveu.
-3. **Verdadeira:** a definição verdadeira é destacada.
+3. **Verdadeira:** a definição verdadeira é destacada, junto com a classe gramatical da palavra (substantivo, verbo...) como curiosidade.
 4. **Pontos da rodada:** cada jogador vê quantos pontos ganhou e por quê.
 5. **Placar:** o placar geral é atualizado.
 
