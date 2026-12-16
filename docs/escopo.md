@@ -130,7 +130,7 @@ A mesma cédula da votação, agora revelada **passo a passo**. O dono vê o bot
 
 ### 9. Placar
 - Folha **PLACAR** com a linha "DEPOIS DA RODADA 3 DE 15".
-- Lista ordenada por pontos: posição, avatar, nome, total e, em verde, o que ganhou nesta rodada. Quem subiu de posição sobe na lista com animação. O líder ganha a coroa rabiscada.
+- Lista ordenada por pontos: posição, avatar, nome, total e, em verde, o que ganhou nesta rodada. Quem subiu de posição sobe na lista com animação.
 - **Para o dono:** **PRÓXIMA RODADA** (volta à tela 6 com nova palavra) ou, na última rodada, **VER RESULTADO**.
 - **Para os outros:** "AGUARDANDO ANA...".
 

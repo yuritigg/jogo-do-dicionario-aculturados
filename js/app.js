@@ -801,7 +801,7 @@
         }
         const seguir = v.souDono && estado === "caiu" ? `<button class="seguir" data-seguir="${esc(id)}">SEGUIR SEM ELE</button>` : "";
         return `<div class="status-jogador ${estado}" data-status="${esc(id)}:${estado}">
-          ${cartao(j.avatar, { rabiscos: false, coroa: v.info && v.info.dono === id })}
+          ${cartao(j.avatar, { rabiscos: false })}
           ${selo}
           <span class="nome">${esc(j.nome)}</span>
           ${seguir}
@@ -1292,7 +1292,7 @@
         return `<div class="linha-placar ${j.posicao === 1 ? "lider" : ""}" style="--d:${(0.5 + i * 0.1).toFixed(2)}s;--de:${(de * 64).toFixed(0)}px">
           ${de > 0 && e.rodada > 1 ? `<span class="sobe etiqueta verde" style="--d:${(1.2 + i * 0.1).toFixed(2)}s">SUBIU</span>` : ""}
           <span class="pos">${j.posicao}º</span>
-          ${cartao(j.avatar, { rabiscos: false, r: i % 2 ? 3 : -3, coroa: j.posicao === 1 && j.pontos > 0 })}
+          ${cartao(j.avatar, { rabiscos: false, r: i % 2 ? 3 : -3 })}
           <span class="nome">${esc(j.nome)}</span>
           <span class="ganho">${ganho}</span>
           <span class="pts">${j.pontos}</span>

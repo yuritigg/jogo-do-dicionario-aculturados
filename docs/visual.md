@@ -123,7 +123,7 @@ Passo a passo, controlado pelo dono da sala:
 O dono vê o botão **PRÓXIMO**; os outros veem "AGUARDANDO ANA..." no rodapé.
 
 ### 3.6 Selo do dono da sala
-**Coroa** amarela por cima da foto do dono (acima da cabeça, sem cobrir o rosto), totalmente visível, na sala de espera e no painel.
+**Coroa** amarela por cima da foto do dono (acima da cabeça, sem cobrir o rosto), totalmente visível, **só na sala de espera**. Durante a partida o dono não tem coroa, para não parecer que está ganhando; a coroa volta só para o vencedor, no resultado final.
 
 ### 3.7 Tela final
 Fundo amarelo, confete, avatar do vencedor grande com a coroa, título recortado "CAMPEÃO!" (ou "CAMPEÕES!" em empate), placar final e, no canto inferior direito, o crédito apagado com o ícone do Instagram.
