@@ -1,0 +1,14 @@
+{
+  "name": "dicionario-paralelo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dicionário Paralelo, jogo do canal Aculturados",
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "e2e": "node testes/e2e/partida.js && node testes/e2e/casos.js",
+    "e2e:firebase": "node testes/e2e/firebase.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
