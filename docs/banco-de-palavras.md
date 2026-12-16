@@ -2,7 +2,9 @@
 
 Todas as palavras do jogo ficam num único arquivo: **`palavras/palavras.csv`**. Para adicionar, corrigir ou apagar palavras, basta editar esse arquivo. O site não tem tela de edição.
 
-O arquivo já vem com **274 palavras**, que podem ser mantidas, corrigidas, trocadas ou apagadas. Isso dá para 9 partidas de 30 rodadas, ou 54 partidas de 5 rodadas, sem repetir palavra.
+O arquivo já vem com **478 palavras**, que podem ser mantidas, corrigidas, trocadas ou apagadas. Isso dá para 15 partidas de 30 rodadas, ou 95 partidas de 5 rodadas, sem repetir palavra.
+
+As 204 palavras mais novas foram conferidas uma a uma no Caldas Aulete e no Michaelis; a tabela com os links está em [`docs/conferencia-palavras-novas.md`](conferencia-palavras-novas.md).
 
 ## Formato do arquivo
 
@@ -72,7 +74,7 @@ Para criar um tema novo, é preciso adicioná-lo também na lista do script de c
 
 A definição verdadeira precisa se misturar com as definições inventadas pelos jogadores. Por isso:
 
-- **Curta e simples:** uma frase, de preferência com menos de 80 caracteres. O limite é 120, igual ao dos jogadores.
+- **Curta e simples:** uma frase, de preferência **entre 35 e 90 caracteres**, que é o tamanho que os jogadores costumam escrever. O limite é 120, igual ao dos jogadores.
 - **Sem ponto final.** O jogo mostra todas as definições em maiúsculas e sem pontuação no fim.
 - **Escreva como um jogador escreveria:** "Vasilha de barro usada para guardar água", e não "Recipiente cerâmico destinado ao armazenamento de líquidos".
 - **Não use a própria palavra** nem palavras da mesma família na definição.
@@ -92,5 +94,10 @@ Estas palavras foram mantidas, mas vale ficar de olho:
 
 **Definições que variam entre dicionários:**
 - tamoeiro, escarpim (em Portugal é sapato leve e baixo; no Brasil virou o "scarpin" de salto), cafua, mungunzá (em parte do país é o nome da canjica; em outra parte, de um prato salgado), maniçoba.
+
+**Palavras novas que merecem atenção:**
+- Podem ser conhecidas por parte do grupo: rabeca, carpideira, cagaita, mangaba, urucubaca, ex-voto, boitatá, jongo, piparote, cocorote, bilboquê, camafeu, berloque, tricórnio, enxó, bateia.
+- Regionais: xinxim (BA), cuxá (MA), tiquira (Norte), regatão (Amazônia), coxilha e sanga (Sul), alamoa (Fernando de Noronha), igapó (Amazônia), xerém (Nordeste).
+- Escolhemos um sentido entre vários: grosa (doze dúzias, e não a lima), trincha (ferramenta de arrancar pregos, e não o pincel), almofadinha (homem arrumado demais), aguada (lugar onde navios pegam água), chanfana (guisado de miúdos; em Portugal é ensopado de cabra). A tabela de conferência lista os outros sentidos.
 
 **Podem ficar desatualizadas:** nenhuma depende de fatos que mudam com o tempo. Só o sentido de gírias como borocoxô e mixuruca pode mudar com os anos.
