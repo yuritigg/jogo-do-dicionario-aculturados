@@ -10,7 +10,6 @@ bilro,substantivo,Objetos e ferramentas,Peça de madeira em forma de fuso usada 
 samburá,substantivo,Objetos e ferramentas,Cesto de cipó ou taquara usado por pescadores para guardar os peixes
 tamoeiro,substantivo,Objetos e ferramentas,Correia de couro que prende a canga dos bois ao cabeçalho do carro
 gazua,substantivo,Objetos e ferramentas,Ferro curvo usado para abrir fechaduras sem a chave
-cutelo,substantivo,Objetos e ferramentas,Faca larga e pesada usada para cortar carne e ossos
 almofariz,substantivo,Objetos e ferramentas,Recipiente onde se moem e trituram substâncias com um pilão
 cavilha,substantivo,Objetos e ferramentas,Pino de madeira ou metal usado para unir ou prender peças
 candeia,substantivo,Objetos e ferramentas,Pequena lamparina de óleo com pavio
@@ -22,18 +21,15 @@ jacá,substantivo,Objetos e ferramentas,Cesto de taquara ou cipó usado para car
 urupema,substantivo,Objetos e ferramentas,Peneira de palha trançada usada para peneirar farinha e massa de mandioca
 tipiti,substantivo,Objetos e ferramentas,Cesto comprido de palha trançada usado para espremer a massa da mandioca
 puçá,substantivo,Objetos e ferramentas,"Pequena rede de pesca em forma de saco, presa a um aro com cabo"
-zarabatana,substantivo,Objetos e ferramentas,Tubo comprido usado para soprar dardos
 borduna,substantivo,Objetos e ferramentas,Arma indígena de madeira em forma de bastão
 bodoque,substantivo,Objetos e ferramentas,Estilingue usado para atirar pedras
 cangalha,substantivo,Objetos e ferramentas,Armação de madeira posta no lombo do animal para pendurar cargas
 bruaca,substantivo,Objetos e ferramentas,Saco de couro usado para levar carga no lombo de animais
-alforje,substantivo,Objetos e ferramentas,Saco duplo carregado no ombro ou no lombo de animais
 algibeira,substantivo,Objetos e ferramentas,"Pequeno bolso costurado na roupa, onde se guardavam moedas"
 moringa,substantivo,Objetos e ferramentas,Vaso de barro com gargalo usado para manter a água fresca
 gamela,substantivo,Objetos e ferramentas,"Vasilha de madeira larga e rasa usada para lavar, amassar ou servir comida"
 dorna,substantivo,Objetos e ferramentas,Vasilha grande de madeira onde se pisam as uvas
 lanceta,substantivo,Objetos e ferramentas,Pequena lâmina de ponta fina usada para fazer cortes na pele
-guizo,substantivo,Objetos e ferramentas,Bolinha oca de metal que chocalha ao ser balançada
 vergasta,substantivo,Objetos e ferramentas,Vara fina e flexível usada para açoitar
 monjolo,substantivo,Objetos e ferramentas,Máquina movida a água usada para pilar grãos
 traquitana,substantivo,Objetos e ferramentas,Carruagem velha e desconjuntada que mal se aguenta de pé
@@ -43,7 +39,6 @@ calhamaço,substantivo,Objetos e ferramentas,"Livro ou caderno muito grosso, de 
 alfarrábio,substantivo,Objetos e ferramentas,"Livro velho e antigo, já gasto pelo tempo"
 garatuja,substantivo,Objetos e ferramentas,Rabisco ou letra malfeita que quase ninguém consegue ler
 lábaro,substantivo,Objetos e ferramentas,Bandeira ou estandarte levado à frente de um grupo ou exército
-manopla,substantivo,Objetos e ferramentas,Luva de ferro que fazia parte da armadura
 adarga,substantivo,Objetos e ferramentas,Escudo de couro oval ou em forma de coração
 alcova,substantivo,Casa e construção,Pequeno quarto de dormir sem janelas para fora
 mansarda,substantivo,Casa e construção,Último andar da casa logo abaixo do telhado
@@ -71,24 +66,19 @@ alfenim,substantivo,Comidas e bebidas,Massa de açúcar branca moldada em figuri
 filhó,substantivo,Comidas e bebidas,Bolinho de massa frita passado no açúcar e canela
 sarapatel,substantivo,Comidas e bebidas,Prato de miúdos de porco ou carneiro cozidos no sangue
 mungunzá,substantivo,Comidas e bebidas,Doce de milho branco cozido com leite e leite de coco
-garapa,substantivo,Comidas e bebidas,"Caldo de cana espremido na hora, servido bem gelado"
 jacuba,substantivo,Comidas e bebidas,"Bebida de água, farinha de mandioca e açúcar ou rapadura"
 quibebe,substantivo,Comidas e bebidas,"Purê de abóbora temperado, servido como acompanhamento"
-tacacá,substantivo,Comidas e bebidas,"Caldo quente da Amazônia feito com tucupi, goma, jambu e camarão"
 maniçoba,substantivo,Comidas e bebidas,Prato paraense de folhas de mandioca moídas cozidas por dias com carnes
 mané-pelado,substantivo,Comidas e bebidas,"Bolo de mandioca ralada com coco, assado até ficar dourado"
 cambuquira,substantivo,Comidas e bebidas,Broto da aboboreira refogado como verdura
 cauim,substantivo,Comidas e bebidas,Bebida fermentada indígena feita de mandioca ou milho
 farnel,substantivo,Comidas e bebidas,Comida levada para comer durante uma viagem ou passeio
 regabofe,substantivo,Festas e diversão,"Festa com muita comida e bebida, onde todo mundo come à vontade"
-gibão,substantivo,Roupas e acessórios,Casaco de couro usado pelos vaqueiros
 alpercata,substantivo,Roupas e acessórios,Sandália de couro ou lona presa ao pé por tiras
 ceroulas,substantivo,Roupas e acessórios,Roupa de baixo masculina que cobre as pernas
 mantilha,substantivo,Roupas e acessórios,Véu de renda usado sobre a cabeça e os ombros
 anágua,substantivo,Roupas e acessórios,Saia de tecido leve usada por baixo do vestido
-polaina,substantivo,Roupas e acessórios,Peça que cobre o peito do pé e a parte de baixo da perna
 balandrau,substantivo,Roupas e acessórios,"Capa larga com capuz e mangas, usada por irmandades religiosas"
-carapuça,substantivo,Roupas e acessórios,Gorro de tecido em forma de cone que se enfia na cabeça
 gorjal,substantivo,Roupas e acessórios,Peça da armadura que protegia o pescoço
 escarpim,substantivo,Roupas e acessórios,Sapato feminino fechado e de bico fino
 jaez,substantivo,Roupas e acessórios,Conjunto de enfeites e arreios de um cavalo
@@ -104,10 +94,6 @@ urutau,substantivo,Bichos,Ave noturna que fica imóvel em galhos parecendo um pe
 mussum,substantivo,Bichos,"Peixe de água doce de corpo comprido, parecido com uma enguia"
 mandi,substantivo,Bichos,Peixe de rio com ferrões nas nadadeiras
 gongolo,substantivo,Bichos,Bicho comprido de muitas patinhas que se enrola quando tocado
-mutuca,substantivo,Bichos,"Mosca grande de picada dolorida, comum perto do gado"
-ariranha,substantivo,Bichos,Lontra grande dos rios da Amazônia e do Pantanal
-jurubeba,substantivo,Plantas,Arbusto de frutos amargos usados em remédios e bebidas
-ora-pro-nóbis,substantivo,Plantas,Planta espinhosa de folhas comestíveis e ricas em proteína
 taioba,substantivo,Plantas,Planta de folhas grandes que são comidas refogadas
 serralha,substantivo,Plantas,Erva comestível de folhas recortadas e flores amarelas
 tiririca,substantivo,Plantas,Capim daninho muito difícil de arrancar
@@ -133,7 +119,6 @@ fâmulo,substantivo,Pessoas,Criado ou empregado que serve dentro de uma casa
 galalau,substantivo,Pessoas,"Homem muito alto e desengonçado, que se destaca no meio de todos"
 macambúzio,adjetivo,Pessoas,"Triste, calado e fechado, sempre de cara amarrada"
 mandrião,adjetivo,Pessoas,"Preguiçoso e vadio, que foge de qualquer trabalho"
-mequetrefe,substantivo,Pessoas,Pessoa intrometida e sem importância
 mofino,adjetivo,Pessoas,"Infeliz e azarado, que vive com má sorte"
 nefelibata,substantivo,Pessoas,"Pessoa sonhadora, que vive com a cabeça nas nuvens"
 parlapatão,substantivo,Pessoas,Mentiroso que vive contando vantagem do que não fez
@@ -151,7 +136,6 @@ lorpa,adjetivo,Pessoas,"Tolo, ingênuo e bobo, que cai em qualquer conversa"
 mentecapto,adjetivo,Pessoas,"Que perdeu o juízo, louco, sem saber o que faz"
 pândego,adjetivo,Pessoas,"Brincalhão e farrista, que gosta de festa e de piada"
 gaiato,adjetivo,Pessoas,"Brincalhão e engraçado, que vive aprontando com os outros"
-casmurro,adjetivo,Pessoas,"Teimoso, calado e fechado em si, de pouca conversa"
 sacripanta,substantivo,Pessoas,"Pessoa sem caráter e canalha, capaz de qualquer trapaça"
 bufarinheiro,substantivo,Pessoas,"Vendedor ambulante de miudezas como linhas, agulhas e botões"
 estafeta,substantivo,Pessoas,Mensageiro que leva cartas e recados
@@ -161,17 +145,13 @@ taifeiro,substantivo,Pessoas,Marinheiro que serve à mesa a bordo
 fedelho,substantivo,Pessoas,Criança ou garoto sem experiência que se mete em conversa de adulto
 traquinas,adjetivo,Pessoas,"Travesso, que vive fazendo arte e aprontando"
 borracho,adjetivo,Pessoas,"Bêbado, que bebeu tanto que mal consegue ficar de pé"
-pau-d'água,substantivo,Pessoas,"Pessoa que vive bêbada, sempre com um copo na mão"
 filáucia,substantivo,Qualidades,"Amor-próprio exagerado, presunção de quem se acha o máximo"
 bazófia,substantivo,Qualidades,Vaidade e gabolice de quem vive contando vantagem
 facúndia,substantivo,Qualidades,"Facilidade de falar bonito, eloquência"
-pachorra,substantivo,Qualidades,Calma e lentidão de quem faz tudo sem pressa nenhuma
 modorra,substantivo,Qualidades,"Sonolência pesada que dá depois de comer, preguiça"
 gáudio,substantivo,Qualidades,"Alegria muito grande, contentamento de quem comemora"
 cachaço,substantivo,Corpo,"Parte de trás do pescoço, sobretudo quando é grossa"
-buço,substantivo,Corpo,Penugem fininha que aparece acima do lábio superior
 glabela,substantivo,Corpo,Espaço liso que fica entre as duas sobrancelhas
-úvula,substantivo,Corpo,Pequena carne pendurada no fundo da garganta
 hálux,substantivo,Corpo,"O dedão do pé, o maior dos dedos do pé"
 cocuruto,substantivo,Corpo,"O alto da cabeça, o ponto mais alto do topo"
 sobrecenho,substantivo,Corpo,"Cara fechada, com as sobrancelhas franzidas"
@@ -196,19 +176,16 @@ saracotear,verbo,Ações,"Mexer o corpo com graça, rebolando de um lado para o 
 tartamudear,verbo,Ações,"Gaguejar, falar tropeçando e repetindo as sílabas"
 tergiversar,verbo,Ações,Fugir do assunto e enrolar para não responder
 vilipendiar,verbo,Ações,Tratar com desprezo e humilhar alguém publicamente
-zanzar,verbo,Ações,"Andar à toa, de um lado para o outro"
 arengar,verbo,Ações,Discutir e bater boca por qualquer motivo
 bazofiar,verbo,Ações,Contar vantagem e gabar-se do que fez ou não fez
 chasquear,verbo,Ações,"Zombar e debochar de alguém, fazer piada da cara dele"
 escarafunchar,verbo,Ações,"Remexer, vasculhar com as unhas ou os dedos"
 esgueirar,verbo,Ações,"Sair de mansinho, às escondidas, sem ninguém perceber"
 defenestrar,verbo,Ações,"Atirar alguém ou alguma coisa pela janela, de dentro para fora"
-bafafá,substantivo,Confusão e conversa,"Confusão com briga e bate-boca, alvoroço"
 celeuma,substantivo,Confusão e conversa,"Discussão barulhenta e acalorada, polêmica que não acaba"
 cizânia,substantivo,Confusão e conversa,Discórdia e desentendimento plantados entre amigos
 conchavo,substantivo,Confusão e conversa,Acordo secreto entre pessoas para tirar vantagem
 entrevero,substantivo,Confusão e conversa,Briga confusa e desordenada entre muitas pessoas
-escarcéu,substantivo,Confusão e conversa,"Barulho, gritaria e escândalo por causa de pouca coisa"
 esbórnia,substantivo,Festas e diversão,"Farra sem limites, com muita bebida e bagunça"
 fuzarca,substantivo,Festas e diversão,Farra e bagunça barulhenta entre amigos
 quiproquó,substantivo,Confusão e conversa,Confusão causada por um mal-entendido
@@ -229,7 +206,6 @@ quizila,substantivo,Confusão e conversa,Antipatia e implicância que não deixa
 rusga,substantivo,Confusão e conversa,"Pequena briga, desentendimento passageiro entre amigos"
 arrufo,substantivo,Confusão e conversa,"Zanga passageira, amuo de quem ficou chateado à toa"
 muxoxo,substantivo,Confusão e conversa,Estalo com a língua em sinal de desprezo
-furdunço,substantivo,Festas e diversão,"Festa animada e bagunçada, cheia de gente e barulho"
 forrobodó,substantivo,Festas e diversão,"Baile popular animado, arrasta-pé que vai até tarde"
 fuxico,substantivo,Confusão e conversa,"Fofoca, mexerico sobre a vida dos outros"
 bochincho,substantivo,Festas e diversão,"Baile popular do interior gaúcho, que às vezes acaba em briga"
@@ -240,17 +216,13 @@ pindaíba,substantivo,Confusão e conversa,"Falta de dinheiro, situação de que
 quebranto,substantivo,Crenças e costumes,Mau-olhado que deixa a pessoa abatida
 patuá,substantivo,Crenças e costumes,Saquinho com orações carregado no pescoço como amuleto
 badulaque,substantivo,Objetos e ferramentas,"Enfeite ou objeto de pouco valor, bugiganga"
-cacareco,substantivo,Objetos e ferramentas,Objeto velho e sem valor guardado em casa
 pantomima,substantivo,Festas e diversão,"Representação teatral feita só com gestos, sem falas"
 abstruso,adjetivo,Qualidades,"Difícil de entender, cheio de ideias complicadas"
 açodado,adjetivo,Qualidades,"Apressado e afobado, que faz tudo sem pensar"
 atabalhoado,adjetivo,Qualidades,Feito às pressas e de qualquer jeito
-borocoxô,adjetivo,Qualidades,"Desanimado e abatido, sem vontade de nada"
-chinfrim,adjetivo,Qualidades,"De má qualidade, ordinário e sem nenhum valor"
 estapafúrdio,adjetivo,Qualidades,"Esquisito, extravagante, sem pé nem cabeça"
 fescenino,adjetivo,Qualidades,"Obsceno e picante, cheio de malícia"
 loquaz,adjetivo,Qualidades,"Que fala muito e com facilidade, falante"
-mixuruca,adjetivo,Qualidades,"Fraco, pequeno e de pouco valor, que decepciona"
 rocambolesco,adjetivo,Qualidades,Cheio de reviravoltas e acontecimentos mirabolantes
 trôpego,adjetivo,Qualidades,"Que anda com dificuldade, cambaleando"
 ufano,adjetivo,Qualidades,"Orgulhoso e cheio de si, que se gaba do que tem"
@@ -260,14 +232,12 @@ encafifado,adjetivo,Qualidades,"Desconfiado e encucado, com uma ideia que não s
 debalde,advérbio,Qualidades,"Em vão, inutilmente, sem nenhum resultado"
 tílburi,substantivo,Transportes,"Carruagem de duas rodas para dois passageiros, puxada por um cavalo"
 liteira,substantivo,Transportes,Cadeira coberta carregada por pessoas ou animais
-saveiro,substantivo,Transportes,Barco a vela usado para levar cargas na Bahia
 igarité,substantivo,Transportes,Canoa grande usada nos rios da Amazônia
 catraia,substantivo,Transportes,Barco pequeno que leva pessoas de uma margem a outra
 bergantim,substantivo,Transportes,"Embarcação antiga e ligeira, movida a vela e a remo"
 chalupa,substantivo,Transportes,Pequena embarcação a vela com um mastro
 tijuco,substantivo,Lugares e natureza,"Lama, lodo, atoleiro onde o pé afunda"
 algar,substantivo,Lugares e natureza,Caverna ou cova funda aberta na rocha
-cafundó,substantivo,Lugares e natureza,Lugar muito distante e de difícil acesso
 cacimba,substantivo,Lugares e natureza,Poço cavado no chão para juntar água de beber
 coivara,substantivo,Lugares e natureza,Monte de galhos juntados para queimar ao limpar um terreno
 arrebol,substantivo,Lugares e natureza,Vermelhidão do céu ao amanhecer ou ao entardecer

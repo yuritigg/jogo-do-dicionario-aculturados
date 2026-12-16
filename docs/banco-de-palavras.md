@@ -2,7 +2,7 @@
 
 Todas as palavras do jogo ficam num único arquivo: **`palavras/palavras.csv`**. Para adicionar, corrigir ou apagar palavras, basta editar esse arquivo. O site não tem tela de edição.
 
-O arquivo já vem com **478 palavras**, que podem ser mantidas, corrigidas, trocadas ou apagadas. Isso dá para 15 partidas de 30 rodadas, ou 95 partidas de 5 rodadas, sem repetir palavra.
+O arquivo já vem com **448 palavras**, que podem ser mantidas, corrigidas, trocadas ou apagadas. Isso dá para 14 partidas de 30 rodadas, ou 89 partidas de 5 rodadas, sem repetir palavra.
 
 As 204 palavras mais novas foram conferidas uma a uma no Caldas Aulete e no Michaelis; a tabela com os links está em [`docs/conferencia-palavras-novas.md`](conferencia-palavras-novas.md).
 
@@ -85,8 +85,10 @@ A definição verdadeira precisa se misturar com as definições inventadas pelo
 
 Estas palavras foram mantidas, mas vale ficar de olho:
 
+**Palavras tiradas por serem fáceis demais (dezembro de 2026):** cutelo, zarabatana, alforje, guizo, manopla, tacacá, garapa, gibão, polaina, carapuça, ariranha, mutuca, jurubeba, ora-pro-nóbis, mequetrefe, casmurro, pau-d'água, pachorra, buço, úvula, zanzar, bafafá, escarcéu, cacareco, borocoxô, chinfrim, mixuruca, furdunço, saveiro, cafundó.
+
 **Podem ser conhecidas por parte do grupo** (a rodada fica fácil para quem conhece):
-- garapa, cafundó, pindaíba, fuxico, carapuça, casmurro, tiririca, mixuruca, borocoxô, paiol, lábaro (do Hino Nacional), moringa, xaxim, gibão, cutelo, almofariz, alpendre, bodoque, saveiro, jurubeba, taioba, ora-pro-nóbis, tacacá, quibebe.
+- pindaíba, fuxico, tiririca, paiol, lábaro (do Hino Nacional), moringa, xaxim, almofariz, alpendre, bodoque, taioba, quibebe.
 - Muitas palavras são **regionais**: são raras no Sudeste e comuns no Nordeste ou no Sul (por exemplo, jacá, urupema, fifó, mungunzá, bochincho, mocó, tabaréu). Num grupo de uma região, vale apagar as palavras de lá.
 
 **Têm mais de um significado** (a definição escolhida é só uma delas):

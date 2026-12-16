@@ -79,13 +79,6 @@ window.PALAVRAS = [
 "definicao": "Ferro curvo usado para abrir fechaduras sem a chave"
 },
 {
-"id": "e8940a4277",
-"palavra": "cutelo",
-"classe": "substantivo",
-"tema": "Objetos e ferramentas",
-"definicao": "Faca larga e pesada usada para cortar carne e ossos"
-},
-{
 "id": "1c10c83bd0",
 "palavra": "almofariz",
 "classe": "substantivo",
@@ -163,13 +156,6 @@ window.PALAVRAS = [
 "definicao": "Pequena rede de pesca em forma de saco, presa a um aro com cabo"
 },
 {
-"id": "5f33fd1fb4",
-"palavra": "zarabatana",
-"classe": "substantivo",
-"tema": "Objetos e ferramentas",
-"definicao": "Tubo comprido usado para soprar dardos"
-},
-{
 "id": "3d8d62693c",
 "palavra": "borduna",
 "classe": "substantivo",
@@ -196,13 +182,6 @@ window.PALAVRAS = [
 "classe": "substantivo",
 "tema": "Objetos e ferramentas",
 "definicao": "Saco de couro usado para levar carga no lombo de animais"
-},
-{
-"id": "0206b44388",
-"palavra": "alforje",
-"classe": "substantivo",
-"tema": "Objetos e ferramentas",
-"definicao": "Saco duplo carregado no ombro ou no lombo de animais"
 },
 {
 "id": "8f52dc35f3",
@@ -238,13 +217,6 @@ window.PALAVRAS = [
 "classe": "substantivo",
 "tema": "Objetos e ferramentas",
 "definicao": "Pequena lâmina de ponta fina usada para fazer cortes na pele"
-},
-{
-"id": "7492134c44",
-"palavra": "guizo",
-"classe": "substantivo",
-"tema": "Objetos e ferramentas",
-"definicao": "Bolinha oca de metal que chocalha ao ser balançada"
 },
 {
 "id": "b376c5baf4",
@@ -308,13 +280,6 @@ window.PALAVRAS = [
 "classe": "substantivo",
 "tema": "Objetos e ferramentas",
 "definicao": "Bandeira ou estandarte levado à frente de um grupo ou exército"
-},
-{
-"id": "92bab2d2a2",
-"palavra": "manopla",
-"classe": "substantivo",
-"tema": "Objetos e ferramentas",
-"definicao": "Luva de ferro que fazia parte da armadura"
 },
 {
 "id": "1260f8a921",
@@ -506,13 +471,6 @@ window.PALAVRAS = [
 "definicao": "Doce de milho branco cozido com leite e leite de coco"
 },
 {
-"id": "5eddaf7d46",
-"palavra": "garapa",
-"classe": "substantivo",
-"tema": "Comidas e bebidas",
-"definicao": "Caldo de cana espremido na hora, servido bem gelado"
-},
-{
 "id": "9bcdff286c",
 "palavra": "jacuba",
 "classe": "substantivo",
@@ -525,13 +483,6 @@ window.PALAVRAS = [
 "classe": "substantivo",
 "tema": "Comidas e bebidas",
 "definicao": "Purê de abóbora temperado, servido como acompanhamento"
-},
-{
-"id": "1304e00ac5",
-"palavra": "tacacá",
-"classe": "substantivo",
-"tema": "Comidas e bebidas",
-"definicao": "Caldo quente da Amazônia feito com tucupi, goma, jambu e camarão"
 },
 {
 "id": "f3bce73202",
@@ -576,13 +527,6 @@ window.PALAVRAS = [
 "definicao": "Festa com muita comida e bebida, onde todo mundo come à vontade"
 },
 {
-"id": "75100c8ec7",
-"palavra": "gibão",
-"classe": "substantivo",
-"tema": "Roupas e acessórios",
-"definicao": "Casaco de couro usado pelos vaqueiros"
-},
-{
 "id": "b5758021b9",
 "palavra": "alpercata",
 "classe": "substantivo",
@@ -611,25 +555,11 @@ window.PALAVRAS = [
 "definicao": "Saia de tecido leve usada por baixo do vestido"
 },
 {
-"id": "0ca36a2a0c",
-"palavra": "polaina",
-"classe": "substantivo",
-"tema": "Roupas e acessórios",
-"definicao": "Peça que cobre o peito do pé e a parte de baixo da perna"
-},
-{
 "id": "2d5b20bfa4",
 "palavra": "balandrau",
 "classe": "substantivo",
 "tema": "Roupas e acessórios",
 "definicao": "Capa larga com capuz e mangas, usada por irmandades religiosas"
-},
-{
-"id": "f0af204d91",
-"palavra": "carapuça",
-"classe": "substantivo",
-"tema": "Roupas e acessórios",
-"definicao": "Gorro de tecido em forma de cone que se enfia na cabeça"
 },
 {
 "id": "a5e479b9b1",
@@ -735,34 +665,6 @@ window.PALAVRAS = [
 "classe": "substantivo",
 "tema": "Bichos",
 "definicao": "Bicho comprido de muitas patinhas que se enrola quando tocado"
-},
-{
-"id": "c3f6815b8c",
-"palavra": "mutuca",
-"classe": "substantivo",
-"tema": "Bichos",
-"definicao": "Mosca grande de picada dolorida, comum perto do gado"
-},
-{
-"id": "02cf919c3d",
-"palavra": "ariranha",
-"classe": "substantivo",
-"tema": "Bichos",
-"definicao": "Lontra grande dos rios da Amazônia e do Pantanal"
-},
-{
-"id": "17aa982541",
-"palavra": "jurubeba",
-"classe": "substantivo",
-"tema": "Plantas",
-"definicao": "Arbusto de frutos amargos usados em remédios e bebidas"
-},
-{
-"id": "dbba8feb59",
-"palavra": "ora-pro-nóbis",
-"classe": "substantivo",
-"tema": "Plantas",
-"definicao": "Planta espinhosa de folhas comestíveis e ricas em proteína"
 },
 {
 "id": "8f719b001e",
@@ -940,13 +842,6 @@ window.PALAVRAS = [
 "definicao": "Preguiçoso e vadio, que foge de qualquer trabalho"
 },
 {
-"id": "36a1ceac3a",
-"palavra": "mequetrefe",
-"classe": "substantivo",
-"tema": "Pessoas",
-"definicao": "Pessoa intrometida e sem importância"
-},
-{
 "id": "5e94afe7bb",
 "palavra": "mofino",
 "classe": "adjetivo",
@@ -1066,13 +961,6 @@ window.PALAVRAS = [
 "definicao": "Brincalhão e engraçado, que vive aprontando com os outros"
 },
 {
-"id": "9c58f98bf7",
-"palavra": "casmurro",
-"classe": "adjetivo",
-"tema": "Pessoas",
-"definicao": "Teimoso, calado e fechado em si, de pouca conversa"
-},
-{
 "id": "2568dd0af0",
 "palavra": "sacripanta",
 "classe": "substantivo",
@@ -1136,13 +1024,6 @@ window.PALAVRAS = [
 "definicao": "Bêbado, que bebeu tanto que mal consegue ficar de pé"
 },
 {
-"id": "0acec25766",
-"palavra": "pau-d'água",
-"classe": "substantivo",
-"tema": "Pessoas",
-"definicao": "Pessoa que vive bêbada, sempre com um copo na mão"
-},
-{
 "id": "0b783c4976",
 "palavra": "filáucia",
 "classe": "substantivo",
@@ -1162,13 +1043,6 @@ window.PALAVRAS = [
 "classe": "substantivo",
 "tema": "Qualidades",
 "definicao": "Facilidade de falar bonito, eloquência"
-},
-{
-"id": "436e7efd2d",
-"palavra": "pachorra",
-"classe": "substantivo",
-"tema": "Qualidades",
-"definicao": "Calma e lentidão de quem faz tudo sem pressa nenhuma"
 },
 {
 "id": "4c89d93669",
@@ -1192,25 +1066,11 @@ window.PALAVRAS = [
 "definicao": "Parte de trás do pescoço, sobretudo quando é grossa"
 },
 {
-"id": "1d681e0c49",
-"palavra": "buço",
-"classe": "substantivo",
-"tema": "Corpo",
-"definicao": "Penugem fininha que aparece acima do lábio superior"
-},
-{
 "id": "82e040d2f3",
 "palavra": "glabela",
 "classe": "substantivo",
 "tema": "Corpo",
 "definicao": "Espaço liso que fica entre as duas sobrancelhas"
-},
-{
-"id": "f653b8294d",
-"palavra": "úvula",
-"classe": "substantivo",
-"tema": "Corpo",
-"definicao": "Pequena carne pendurada no fundo da garganta"
 },
 {
 "id": "1967791aaf",
@@ -1381,13 +1241,6 @@ window.PALAVRAS = [
 "definicao": "Tratar com desprezo e humilhar alguém publicamente"
 },
 {
-"id": "3f2c233472",
-"palavra": "zanzar",
-"classe": "verbo",
-"tema": "Ações",
-"definicao": "Andar à toa, de um lado para o outro"
-},
-{
 "id": "e3b545e7a1",
 "palavra": "arengar",
 "classe": "verbo",
@@ -1430,13 +1283,6 @@ window.PALAVRAS = [
 "definicao": "Atirar alguém ou alguma coisa pela janela, de dentro para fora"
 },
 {
-"id": "83df0e658e",
-"palavra": "bafafá",
-"classe": "substantivo",
-"tema": "Confusão e conversa",
-"definicao": "Confusão com briga e bate-boca, alvoroço"
-},
-{
 "id": "58adf3ce34",
 "palavra": "celeuma",
 "classe": "substantivo",
@@ -1463,13 +1309,6 @@ window.PALAVRAS = [
 "classe": "substantivo",
 "tema": "Confusão e conversa",
 "definicao": "Briga confusa e desordenada entre muitas pessoas"
-},
-{
-"id": "135cb00f14",
-"palavra": "escarcéu",
-"classe": "substantivo",
-"tema": "Confusão e conversa",
-"definicao": "Barulho, gritaria e escândalo por causa de pouca coisa"
 },
 {
 "id": "d707797c33",
@@ -1612,13 +1451,6 @@ window.PALAVRAS = [
 "definicao": "Estalo com a língua em sinal de desprezo"
 },
 {
-"id": "7a10abcc25",
-"palavra": "furdunço",
-"classe": "substantivo",
-"tema": "Festas e diversão",
-"definicao": "Festa animada e bagunçada, cheia de gente e barulho"
-},
-{
 "id": "a131b5a642",
 "palavra": "forrobodó",
 "classe": "substantivo",
@@ -1689,13 +1521,6 @@ window.PALAVRAS = [
 "definicao": "Enfeite ou objeto de pouco valor, bugiganga"
 },
 {
-"id": "15681ae3c0",
-"palavra": "cacareco",
-"classe": "substantivo",
-"tema": "Objetos e ferramentas",
-"definicao": "Objeto velho e sem valor guardado em casa"
-},
-{
 "id": "255d8dba12",
 "palavra": "pantomima",
 "classe": "substantivo",
@@ -1724,20 +1549,6 @@ window.PALAVRAS = [
 "definicao": "Feito às pressas e de qualquer jeito"
 },
 {
-"id": "b631edfda0",
-"palavra": "borocoxô",
-"classe": "adjetivo",
-"tema": "Qualidades",
-"definicao": "Desanimado e abatido, sem vontade de nada"
-},
-{
-"id": "1caa2e5240",
-"palavra": "chinfrim",
-"classe": "adjetivo",
-"tema": "Qualidades",
-"definicao": "De má qualidade, ordinário e sem nenhum valor"
-},
-{
 "id": "a650544c36",
 "palavra": "estapafúrdio",
 "classe": "adjetivo",
@@ -1757,13 +1568,6 @@ window.PALAVRAS = [
 "classe": "adjetivo",
 "tema": "Qualidades",
 "definicao": "Que fala muito e com facilidade, falante"
-},
-{
-"id": "643e31b7a3",
-"palavra": "mixuruca",
-"classe": "adjetivo",
-"tema": "Qualidades",
-"definicao": "Fraco, pequeno e de pouco valor, que decepciona"
 },
 {
 "id": "6cb47d610a",
@@ -1829,13 +1633,6 @@ window.PALAVRAS = [
 "definicao": "Cadeira coberta carregada por pessoas ou animais"
 },
 {
-"id": "60bba90652",
-"palavra": "saveiro",
-"classe": "substantivo",
-"tema": "Transportes",
-"definicao": "Barco a vela usado para levar cargas na Bahia"
-},
-{
 "id": "e8fa5a2494",
 "palavra": "igarité",
 "classe": "substantivo",
@@ -1876,13 +1673,6 @@ window.PALAVRAS = [
 "classe": "substantivo",
 "tema": "Lugares e natureza",
 "definicao": "Caverna ou cova funda aberta na rocha"
-},
-{
-"id": "8e7a8c854a",
-"palavra": "cafundó",
-"classe": "substantivo",
-"tema": "Lugares e natureza",
-"definicao": "Lugar muito distante e de difícil acesso"
 },
 {
 "id": "6cfe74394c",
