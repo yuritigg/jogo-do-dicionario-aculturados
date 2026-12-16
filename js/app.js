@@ -1373,7 +1373,6 @@
     tela.innerHTML = `
       <div style="position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0">${confete}</div>
       ${adesivo("adesivos/adesivo-estrelas.png", "left:-8px;top:330px;width:58px", -10, 1.4)}
-      ${adesivo("adesivos/adesivo-rock.png", "right:-6px;top:300px;width:44px", 12, 1.6)}
       <div class="final-topo">
         <div class="final-titulo" data-caber>${recorte(!temPontos ? "FIM DE JOGO" : varios ? "CAMPEÕES!" : "CAMPEÃO!", { atraso: 0.2, passo: 0.07, cores: ["c-verde", "c-azul", "c-preto", "c-branco"] })}</div>
         <span class="contexto motivo-fim">${esc(motivo)}</span>
