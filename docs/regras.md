@@ -87,7 +87,7 @@ Todos os jogadores participam de todas as fases. Não existe "vez" de um jogador
 
 - A palavra é **sorteada** do banco. Ninguém escolhe a palavra para favorecer ou prejudicar um jogador.
 - Todos veem a **mesma palavra**, escrita com a grafia correta.
-- Uma palavra **nunca se repete** na mesma partida. Entre partidas, o jogo dá preferência às palavras que ainda não saíram.
+- Uma palavra **nunca se repete** na mesma partida. Na mesma sala, ao "JOGAR DE NOVO", as palavras que já saíram também não voltam, até todas terem saído. Uma sala nova começa sem essa memória.
 - Só a palavra é mostrada: não aparece a classe gramatical (substantivo, verbo, adjetivo...), a origem nem qualquer dica.
 - Se algum jogador **já conhece** a palavra, ele não conta para ninguém. Ele pode escrever a definição que quiser, inclusive uma parecida com a verdadeira (ver seção 8).
 
