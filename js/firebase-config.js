@@ -1,14 +1,13 @@
-/* Configuração do Firebase. Enquanto estiver null, o jogo abre no MODO LOCAL
-   (cada aba do mesmo navegador é um jogador), que serve para testar.
-   Para jogar em celulares diferentes, crie o projeto no Firebase (passo a passo no README)
-   e cole aqui o objeto firebaseConfig que o console do Firebase mostra. Exemplo:
-
+/* Configuração do Firebase do projeto "dicionario-paralelo".
+   Estes dados não são senha: ficam visíveis no site de qualquer jeito. Quem protege o banco
+   são as regras de database.rules.json, publicadas no console do Firebase.
+   Para voltar ao MODO LOCAL (cada aba é um jogador), abra o site com ?local=1 no fim do endereço. */
 window.FIREBASE_CONFIG = {
-  apiKey: "AIza...",
-  authDomain: "seu-projeto.firebaseapp.com",
-  databaseURL: "https://seu-projeto-default-rtdb.firebaseio.com",
-  projectId: "seu-projeto",
-  appId: "1:123:web:abc",
+  apiKey: "AIzaSyBHr8rdnwfQuQsC1iSB6GgLBgSJFg-tcio",
+  authDomain: "dicionario-paralelo.firebaseapp.com",
+  databaseURL: "https://dicionario-paralelo-default-rtdb.firebaseio.com",
+  projectId: "dicionario-paralelo",
+  storageBucket: "dicionario-paralelo.firebasestorage.app",
+  messagingSenderId: "216458970042",
+  appId: "1:216458970042:web:7c7adb43b3953adf955383",
 };
-*/
-window.FIREBASE_CONFIG = null;
