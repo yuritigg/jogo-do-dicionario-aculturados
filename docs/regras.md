@@ -1,10 +1,8 @@
-# Regras do jogo
-
-> Nome do jogo ainda em definição. Neste documento ele é chamado apenas de "o jogo".
+# Dicionário Paralelo: regras do jogo
 
 ## 1. O que é o jogo
 
-É um jogo de blefe com palavras para **3 a 10 jogadores**. Em cada rodada aparece uma **palavra estranha**, que existe no português mas que quase ninguém conhece. Cada jogador inventa uma **definição falsa** para ela, tentando fazer com que pareça verdadeira. Depois, todas as definições aparecem misturadas com a **definição verdadeira**, e cada jogador vota na que acha que é a certa.
+Dicionário Paralelo é um jogo de blefe com palavras para **3 a 10 jogadores**. Em cada rodada aparece uma **palavra estranha**, que existe no português mas que quase ninguém conhece. Cada jogador inventa uma **definição falsa** para ela, tentando fazer com que pareça verdadeira. Depois, todas as definições aparecem misturadas com a **definição verdadeira**, e cada jogador vota na que acha que é a certa.
 
 Ganha pontos quem **descobre a definição verdadeira** e quem **engana os outros** com a própria definição. **Vence quem tiver mais pontos** ao fim da última rodada.
 

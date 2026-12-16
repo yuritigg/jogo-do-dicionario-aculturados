@@ -1,6 +1,4 @@
-# Identidade visual
-
-> O nome do jogo ainda está em definição. Onde ele aparece, este documento usa **[NOME DO JOGO]**.
+# Identidade visual: DICIONÁRIO PARALELO · ACULTURADOS
 
 O jogo é do canal **Aculturados** e usa **a mesma identidade visual do Esquema de Pirâmide**: caderno de escola, colagem de fanzine, letras recortadas, adesivos e rabiscos de caneta. A diferença é que este jogo roda **no celular de cada jogador, em pé**, e não numa TV. Este documento diz o que se mantém, o que se adapta para o celular e o que é novo.
 
@@ -129,7 +127,7 @@ O dono vê o botão **PRÓXIMO**; os outros veem "AGUARDANDO ANA..." no rodapé.
 Pequena **coroa rabiscada** em amarelo sobre o avatar do dono, na sala de espera e no painel.
 
 ### 3.7 Tela final
-Fundo amarelo, confete, avatar do vencedor grande com a coroa, título recortado "[NOME DO JOGO]: CAMPEÃO!" (ou "CAMPEÕES!" em empate), placar final e, no canto inferior direito, o crédito apagado com o ícone do Instagram.
+Fundo amarelo, confete, avatar do vencedor grande com a coroa, título recortado "CAMPEÃO!" (ou "CAMPEÕES!" em empate), placar final e, no canto inferior direito, o crédito apagado com o ícone do Instagram.
 
 ---
 
@@ -185,6 +183,6 @@ Quando você mandar as imagens, eu:
 
 ## 5. Pendências
 
-1. **Nome do jogo**, para a tela inicial e o título.
+1. ~~Nome do jogo~~: **Dicionário Paralelo**.
 2. ~~Avatares 10, 11 e 12~~ (concluído).
-3. Adesivos opcionais (seção 4.2).
+3. Adesivos opcionais (seção 4.2): não foram gerados; o jogo usa os adesivos existentes.

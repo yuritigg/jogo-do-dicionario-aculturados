@@ -1,6 +1,4 @@
-# Escopo do site
-
-> O nome do jogo ainda está em definição. Onde ele aparece, este documento usa **[NOME DO JOGO]**.
+# Escopo do site: DICIONÁRIO PARALELO · ACULTURADOS
 
 ## O que é
 
@@ -54,7 +52,7 @@ Todas as telas são para **celular em pé**. Os botões têm pelo menos 52 px de
 
 ### 1. Tela inicial
 - **Fundo:** armários azuis.
-- **Centro:** o nome **[NOME DO JOGO]** em letras recortadas caindo uma a uma, com a **logo Aculturados logo abaixo**.
+- **Centro:** o nome **DICIONÁRIO PARALELO** em letras recortadas caindo uma a uma, com a **logo Aculturados logo abaixo**.
 - **Decoração:** adesivos nas bordas (C gótico, mão de rock, aviãozinho, estrelas), com "pop" e flutuação.
 - **Botões:**
   - **CRIAR SALA**: leva à tela 4 (Quem é você?) e, ao confirmar, cria a sala;

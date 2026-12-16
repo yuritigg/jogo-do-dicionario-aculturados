@@ -1,0 +1,91 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "salas": {
+      ".indexOn": ["info/atualizadaEm"],
+      "$c": {
+        ".write": "auth != null && ((data.child('info/dono').exists() && root.child('salas/' + $c + '/jogadores/' + data.child('info/dono').val() + '/uid').val() === auth.uid) || (data.exists() && data.child('info/atualizadaEm').val() < now - 86400000))",
+        ".validate": "$c.matches(/^[A-HJKMNP-Z]{4}$/)",
+        "info": {
+          ".read": "auth != null",
+          ".write": "auth != null && (!data.exists() || data.child('atualizadaEm').val() < now - 86400000 || root.child('salas/' + $c + '/jogadores/' + data.child('dono').val() + '/uid').val() === auth.uid || root.child('salas/' + $c + '/uids/' + auth.uid).exists())",
+          "dono": { ".validate": "newData.isString() && newData.val().length <= 30" },
+          "donoPrincipal": { ".validate": "newData.isString() && newData.val().length <= 30" },
+          "rodadas": { ".validate": "newData.val() === 5 || newData.val() === 15 || newData.val() === 30" },
+          "criadaEm": { ".validate": "newData.isNumber()" },
+          "atualizadaEm": { ".validate": "newData.isNumber()" },
+          "$outro": { ".validate": false }
+        },
+        "uids": {
+          ".read": "auth != null",
+          "$uid": {
+            ".write": "auth != null && $uid === auth.uid",
+            ".validate": "newData.isString() && newData.val().length <= 30"
+          }
+        },
+        "jogadores": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('salas/' + $c + '/info').exists()",
+          "$id": {
+            ".validate": "newData.hasChildren(['nome', 'avatar', 'ordem', 'uid'])",
+            "nome": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 12" },
+            "avatar": { ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 12" },
+            "ordem": { ".validate": "newData.isNumber()" },
+            "uid": { ".validate": "newData.isString() && newData.val().length <= 128" },
+            "$outro": { ".validate": false }
+          }
+        },
+        "presenca": {
+          ".read": "auth != null",
+          "$id": {
+            ".write": "auth != null && (root.child('salas/' + $c + '/jogadores/' + $id + '/uid').val() === auth.uid || !newData.exists())",
+            "online": { ".validate": "newData.isBoolean()" },
+            "vistoEm": { ".validate": "newData.isNumber()" },
+            "$outro": { ".validate": false }
+          }
+        },
+        "estado": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('salas/' + $c + '/jogadores/' + root.child('salas/' + $c + '/info/dono').val() + '/uid').val() === auth.uid"
+        },
+        "prontos": {
+          ".read": "auth != null",
+          "$r": {
+            "$fase": {
+              "$id": {
+                ".write": "auth != null && root.child('salas/' + $c + '/jogadores/' + $id + '/uid').val() === auth.uid",
+                ".validate": "newData.isBoolean()"
+              }
+            }
+          }
+        },
+        "defs": {
+          "$r": {
+            ".read": "auth != null && root.child('salas/' + $c + '/jogadores/' + root.child('salas/' + $c + '/info/dono').val() + '/uid').val() === auth.uid",
+            "$id": {
+              ".read": "auth != null && root.child('salas/' + $c + '/jogadores/' + $id + '/uid').val() === auth.uid",
+              ".write": "auth != null && !data.exists() && root.child('salas/' + $c + '/jogadores/' + $id + '/uid').val() === auth.uid",
+              ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 120"
+            }
+          }
+        },
+        "votos": {
+          "$r": {
+            ".read": "auth != null && root.child('salas/' + $c + '/jogadores/' + root.child('salas/' + $c + '/info/dono').val() + '/uid').val() === auth.uid",
+            "$id": {
+              ".read": "auth != null && root.child('salas/' + $c + '/jogadores/' + $id + '/uid').val() === auth.uid",
+              ".write": "auth != null && !data.exists() && root.child('salas/' + $c + '/jogadores/' + $id + '/uid').val() === auth.uid",
+              ".validate": "newData.isString() && newData.val().length === 1"
+            }
+          }
+        },
+        "privado": {
+          ".read": "auth != null && root.child('salas/' + $c + '/jogadores/' + root.child('salas/' + $c + '/info/dono').val() + '/uid').val() === auth.uid",
+          ".write": "auth != null && root.child('salas/' + $c + '/jogadores/' + root.child('salas/' + $c + '/info/dono').val() + '/uid').val() === auth.uid"
+        },
+        "$outro": { ".validate": false }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+testes/e2e/fotos/
+*-debug.log
+.firebase/
