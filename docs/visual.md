@@ -156,7 +156,9 @@ Match exactly the style of the attached avatar images. Black and white graffiti 
 |---|---|---|---|
 | 10 | avatar-10 | `a confident young woman with a huge round afro, big headphones around her neck, small gold stud earrings and a smug side smile with one raised eyebrow` | A moça do black power, cara de "eu sei a resposta" |
 | 11 | avatar-11 | `a sunburned fisherman uncle with a floppy fishing hat full of hooks and lures, a wide toothy grin, thick stubble, holding a small fish up next to his face` | O tio pescador (combina com palavras como samburá e puçá) |
-| 12 | avatar-12 | `a tough woman from the Brazilian backlands wearing a traditional round leather cowboy hat with a chin strap, a long thick braid over her shoulder, a scarf around her neck and a squinting suspicious look` | A vaqueira do sertão, desconfiada de todas as definições |
+| 12 | avatar-12 | `a sly stage magician with a very tall top hat tilted to one side, a thin curly waxed mustache, a bow tie and a cape collar, winking with one eye and a sneaky grin, holding up a single playing card between two fingers next to his face` | O mágico trapaceiro, que combina com o blefe do jogo |
+
+**Situação:** os três foram gerados, recortados e padronizados (fundo transparente, borda de adesivo de 20 px, personagem na mesma caixa de 899 px dos outros, alinhado pela base, em preto e branco puro). Os originais estão em `assets/referencias/originais/Ícones/` (Black power, Pescador e Mágico).
 
 ### 4.2 Adesivos novos (opcionais)
 
@@ -184,5 +186,5 @@ Quando você mandar as imagens, eu:
 ## 5. Pendências
 
 1. **Nome do jogo**, para a tela inicial e o título.
-2. **Avatares 10, 11 e 12** (prompts na seção 4.1).
+2. ~~Avatares 10, 11 e 12~~ (concluído).
 3. Adesivos opcionais (seção 4.2).
