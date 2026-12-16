@@ -521,7 +521,7 @@
       exigirDono();
       const e = S.estado;
       if (e.fase === "revelacao") {
-        if ((e.passo || 1) < 4) await gravarEstado({ ...e, passo: (e.passo || 1) + 1 });
+        if ((e.passo || 1) < 3) await gravarEstado({ ...e, passo: (e.passo || 1) + 1 });
         else await gravarEstado({ ...e, fase: "placar" });
       } else if (e.fase === "placar") {
         if (e.rodada >= e.totalRodadas) await gravarEstado({ ...e, fase: "final", motivo: "fim" });

@@ -185,10 +185,9 @@ O **conteúdo** das definições não é alterado: as palavras escolhidas, a ord
 A revelação acontece nesta ordem, para criar suspense:
 
 1. **Votos:** para cada definição da cédula, aparecem os votos que ela recebeu (quem votou nela).
-2. **Autores:** cada definição falsa mostra quem a escreveu.
-3. **Verdadeira:** a definição verdadeira é destacada, junto com a classe gramatical da palavra (substantivo, verbo...) como curiosidade.
-4. **Pontos da rodada:** cada jogador vê quantos pontos ganhou e por quê.
-5. **Placar:** o placar geral é atualizado.
+2. **Autores e verdadeira, juntos:** cada definição falsa mostra quem a escreveu e, ao mesmo tempo, a verdadeira é destacada, com a classe gramatical da palavra (substantivo, verbo...) como curiosidade. As duas coisas aparecem juntas porque, revelados os autores, a definição que sobra sem autor já entrega a verdadeira.
+3. **Pontos da rodada:** cada jogador vê quantos pontos ganhou e por quê.
+4. **Placar:** o placar geral é atualizado.
 
 ---
 
@@ -257,7 +256,7 @@ RODADA
   PONTOS:
       voto na verdadeira: +2 para quem votou (acertos + 1)
       voto em definição de jogador: +1 para cada autor dela (enganados + 1)
-  REVELAÇÃO: votos, autores, verdadeira, pontos, placar
+  REVELAÇÃO: votos; autores e verdadeira juntos; pontos; placar
   se rodada == totalRodadas: FIM
   senão: rodada + 1
 

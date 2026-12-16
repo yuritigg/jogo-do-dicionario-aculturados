@@ -175,8 +175,8 @@
     const n = String(avatar || 1).padStart(2, "0");
     return `<div class="cartao ${corAvatar(avatar)} ${o.classe || ""}" style="--r:${o.r == null ? 0 : o.r}deg;${o.estilo || ""}">
       ${o.rabiscos === false ? "" : rabiscos()}
+      <img class="foto" src="assets/avatares/avatar-${n}.png" alt="" draggable="false">
       ${o.coroa ? '<img class="coroa-dono" src="assets/adesivos/adesivo-coroa.png" alt="" draggable="false">' : ""}
-      <img src="assets/avatares/avatar-${n}.png" alt="" draggable="false">
     </div>`;
   }
 
@@ -972,7 +972,7 @@
     E.confirmando = null;
     tela.innerHTML = `
       ${cabecaPalavra(v)}
-      ${folha({ titulo: "SUA DEFINIÇÃO", conteudo: `<div id="area-escrita"></div>`, atraso: 0.3, r: -0.4 })}
+      ${folha({ conteudo: `<div id="area-escrita"></div>`, atraso: 0.3, r: -0.4 })}
       <div class="painel" id="painel"></div>`;
     atualizarEscrita(v, true);
   }
@@ -1166,15 +1166,15 @@
     if (corpo.dataset.passo !== String(passo)) {
       const antes = E.passoMostrado;
       corpo.dataset.passo = String(passo);
-      corpo.innerHTML = passo < 4 ? cedulaRevelada(v, passo, antes) : pontosDaRodada(v);
+      corpo.innerHTML = passo < 3 ? cedulaRevelada(v, passo, antes) : pontosDaRodada(v);
       E.passoMostrado = passo;
       retocar(corpo);
       if (passo > antes && antes > 0) vibrar(12);
-      const alvo = passo === 3 ? corpo.querySelector(".opcao.verdadeira") : null;
+      const alvo = passo === 2 ? corpo.querySelector(".opcao.verdadeira") : null;
       if (alvo && alvo.scrollIntoView) setTimeout(() => alvo.scrollIntoView({ behavior: MENOS_MOVIMENTO ? "auto" : "smooth", block: "center" }), 250);
-      if (passo === 4) window.scrollTo({ top: 0, behavior: MENOS_MOVIMENTO ? "auto" : "smooth" });
+      if (passo === 3) window.scrollTo({ top: 0, behavior: MENOS_MOVIMENTO ? "auto" : "smooth" });
     }
-    const rotulo = passo < 4 ? ["", "QUEM ESCREVEU?", "QUAL É A VERDADEIRA?", "PONTOS DA RODADA"][passo] : "VER PLACAR";
+    const rotulo = passo < 3 ? ["", "REVELAR AS DEFINIÇÕES", "PONTOS DA RODADA"][passo] : "VER PLACAR";
     const html = v.souDono
       ? `<button class="botao chamativo" id="btn-avancar" style="--d:.3s">${rotulo}</button>`
       : rodapeAguardando(v);
@@ -1198,51 +1198,45 @@
     const iguais = r.iguaisVerdadeira || [];
     const opcoes = e.cedula || [];
     const novo = (s) => s > antes; // anima só o que aparece agora
-    const titulo = ["", "OS VOTOS", "AS MENTIRAS", "A VERDADEIRA"][passo];
+    const titulo = ["", "OS VOTOS", "A VERDADE"][passo];
     const fs = L.tamanhoCedula(opcoes.length);
     const itens = opcoes
       .map((o, i) => {
         const ehVerdadeira = o.id === r.verdadeiraId;
         const eleitores = Object.keys(votos).filter((id) => votos[id] === o.id);
-        const cls = ["opcao", passo >= 2 && !ehVerdadeira ? "falsa" : "", passo >= 3 && ehVerdadeira ? "verdadeira" : ""].join(" ");
-        let extra = "";
-        if (passo >= 1) {
-          extra += `<div class="votos-op ${novo(1) ? "" : "sem-anim"}">${
-            eleitores.length
-              ? eleitores
-                  .map((id, k) => {
-                    const j = jogadorDe(v, id);
-                    return j ? cartao(j.avatar, { classe: "mini", rabiscos: false, r: k % 2 ? 4 : -4, estilo: `--d:${(0.2 + i * 0.25 + k * 0.15).toFixed(2)}s` }) : "";
-                  })
-                  .join("")
-              : `<span class="contexto" style="font-size:12px">NENHUM VOTO</span>`
-          }</div>`;
-        }
-        if (passo >= 2 && !ehVerdadeira) {
+        const revelou = passo >= 2;
+        const cls = ["opcao", revelou && !ehVerdadeira ? "falsa" : "", revelou && ehVerdadeira ? "verdadeira" : ""].join(" ");
+        /* uma linha só: fotos de quem votou e, a partir do passo 2, a etiqueta de quem escreveu */
+        const fotos = eleitores.length
+          ? eleitores
+              .map((id, k) => {
+                const j = jogadorDe(v, id);
+                return j ? cartao(j.avatar, { classe: "mini", rabiscos: false, r: k % 2 ? 4 : -4, estilo: `--d:${(0.2 + i * 0.2 + k * 0.12).toFixed(2)}s` }) : "";
+              })
+              .join("")
+          : `<span class="contexto" style="font-size:12px">NENHUM VOTO</span>`;
+        let etiquetas = "";
+        let risco = "";
+        let circulo = "";
+        let classe = "";
+        if (revelou && !ehVerdadeira) {
           const autores = autoria[o.id] || [];
-          extra += `<div class="autoria ${novo(2) ? "" : "sem-anim"}">${autores
-            .map((id) => {
-              const j = jogadorDe(v, id);
-              return j ? cartao(j.avatar, { classe: "mini", rabiscos: false }) : "";
-            })
-            .join("")}
-            <span class="etiqueta vermelho" style="--d:${(0.3 + i * 0.2).toFixed(2)}s">MENTIRA DE ${esc(nomesJuntos(autores.map((id) => nomeDe(v, id))))}</span></div>`;
-          extra += svgRisco("#e5383b", 0.2 + i * 0.2, 5, novo(2));
+          etiquetas = `<span class="etiqueta vermelho" style="--d:${(0.3 + i * 0.15).toFixed(2)}s">MENTIRA DE ${esc(nomesJuntos(autores.map((id) => nomeDe(v, id))))}</span>`;
+          risco = svgRisco("#e5383b", 0.2 + i * 0.15, 5, novo(2));
         }
-        if (passo >= 3 && ehVerdadeira) {
+        if (revelou && ehVerdadeira) {
           const p = v.palavra || {};
-          extra += `<div class="autoria ${novo(3) ? "" : "sem-anim"}"><span class="etiqueta verde" style="--d:.6s">VERDADEIRA</span>
-            ${iguais.length ? `<span class="etiqueta branco" style="--d:.8s">TAMBÉM ESCRITA POR ${esc(nomesJuntos(iguais.map((id) => nomeDe(v, id))))}</span>` : ""}</div>
-            <span class="classe-palavra">${esc(MAI(p.classe || ""))}${p.tema ? " · " + esc(MAI(p.tema)) : ""}</span>`;
-          extra += svgCirculo("#3ddc5a", 0.2, 5, "circulo", novo(3));
+          etiquetas = `<span class="etiqueta verde" style="--d:.5s">VERDADEIRA</span>${
+            iguais.length ? `<span class="etiqueta" style="--d:.7s">TAMBÉM ESCRITA POR ${esc(nomesJuntos(iguais.map((id) => nomeDe(v, id))))}</span>` : ""
+          }`;
+          classe = `<span class="classe-palavra">${esc(MAI(p.classe || ""))}${p.tema ? " · " + esc(MAI(p.tema)) : ""}</span>`;
+          circulo = svgCirculo("#3ddc5a", 0.3, 5, "circulo", novo(2));
         }
-        const svgs = extra.match(/<svg[\s\S]*?<\/svg>/g) || [];
-        const risco = svgs.filter((x) => x.includes("risco")).join("");
-        const circulo = svgs.filter((x) => !x.includes("risco")).join("");
         return `<div class="${cls}" style="--r:${i % 2 ? 0.5 : -0.5}deg;animation:none">
           <span class="letra-op">${o.id}</span>
           <span class="texto-op"><span class="texto-linha">${esc(o.texto)}${risco}</span>
-            ${extra.replace(/<svg[\s\S]*?<\/svg>/g, "")}
+            <span class="linha-rev ${novo(2) ? "" : "sem-anim"}"><span class="votos-op ${novo(1) ? "" : "sem-anim"}">${fotos}</span>${etiquetas}</span>
+            ${classe}
           </span>
           ${circulo}
         </div>`;

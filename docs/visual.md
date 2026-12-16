@@ -115,16 +115,15 @@ Cada definição é um **pedaço de papel** com uma **letra recortada** à esque
 
 ### 3.5 Revelação
 Passo a passo, controlado pelo dono da sala:
-1. **Votos:** os avatares pequenos de quem votou "colam" em cima de cada cartão, um por um.
-2. **Autores:** cada definição falsa ganha uma etiqueta-carimbo **"MENTIRA DE ANA"** com o avatar do autor e um risco vermelho de caneta.
-3. **Verdadeira:** a definição certa ganha o **círculo verde de caneta** e a etiqueta **"VERDADEIRA"**, com a classe gramatical embaixo, em máquina de escrever ("SUBSTANTIVO · OBJETOS E FERRAMENTAS").
-4. **Pontos da rodada:** cartão de cada jogador com etiquetas **"+2 ACERTOU"** (verde) e **"+1 ENGANOU"** (azul) por voto recebido.
-5. **Placar:** lista ordenada por pontos, com avatar, nome e total; quem subiu de posição sobe na lista com uma animação curta.
+1. **Votos:** as fotos pequenas de quem votou "colam" em cima de cada cartão, uma por uma, lado a lado numa linha só.
+2. **Autores e verdadeira:** na mesma linha das fotos, cada definição falsa ganha a etiqueta-carimbo **"MENTIRA DE ANA"** e um risco vermelho de caneta. Ao mesmo tempo, a definição certa ganha o **círculo verde de caneta** e a etiqueta **"VERDADEIRA"**, com a classe gramatical embaixo, em máquina de escrever ("SUBSTANTIVO · OBJETOS E FERRAMENTAS").
+3. **Pontos da rodada:** cartão de cada jogador com etiquetas **"+2 ACERTOU"** (verde) e **"+1 ENGANOU"** (azul).
+4. **Placar:** lista ordenada por pontos, com avatar, nome e total; quem subiu de posição sobe na lista com uma animação curta.
 
 O dono vê o botão **PRÓXIMO**; os outros veem "AGUARDANDO ANA..." no rodapé.
 
 ### 3.6 Selo do dono da sala
-Pequena **coroa rabiscada** em amarelo sobre o avatar do dono, na sala de espera e no painel.
+**Coroa** amarela por cima da foto do dono (acima da cabeça, sem cobrir o rosto), totalmente visível, na sala de espera e no painel.
 
 ### 3.7 Tela final
 Fundo amarelo, confete, avatar do vencedor grande com a coroa, título recortado "CAMPEÃO!" (ou "CAMPEÕES!" em empate), placar final e, no canto inferior direito, o crédito apagado com o ícone do Instagram.

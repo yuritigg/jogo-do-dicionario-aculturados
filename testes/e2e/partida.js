@@ -44,7 +44,7 @@ const PASTA = process.argv[2] || path.join(__dirname, "fotos");
       if (r === 1) await foto(bruno, "07-votacao");
       for (const p of todos) await A.votar(p);
       await A.esperarFase(ana, "revelacao");
-      for (let passo = 1; passo <= 4; passo++) {
+      for (let passo = 1; passo <= 3; passo++) {
         if (r === 1) await foto(bruno, `08-revelacao-passo-${passo}`);
         await ana.locator("#btn-avancar").click();
         await A.pausa(400);

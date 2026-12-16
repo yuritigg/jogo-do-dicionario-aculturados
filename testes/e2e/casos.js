@@ -84,7 +84,7 @@ const CASOS = {
     await esperarTexto(ana, "CARLA VOLTOU");
     for (const p of [ana, bruno, carla2]) await A.votar(p);
     await A.esperarFase(ana, "revelacao");
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 2; i++) {
       await ana.locator("#btn-avancar").click();
       await A.pausa(300);
     }
@@ -135,7 +135,7 @@ const CASOS = {
     const [ana] = pags;
     await ana.locator("[data-comecar]").click();
     await rodadaNormal(pags);
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 3; i++) {
       await ana.locator("#btn-avancar").click();
       await A.pausa(300);
     }
@@ -215,10 +215,8 @@ const CASOS = {
     assert.ok(await pags[0].locator(`#cedula [data-op="${verdadeira}"]`).isDisabled(), "Ana não vota na verdadeira, que é a dela");
     for (let i = 0; i < 10; i++) await A.votar(pags[i], i === 0 ? null : i < 5 ? verdadeira : null);
     await A.esperarFase(pags[0], "revelacao");
-    for (let i = 0; i < 2; i++) {
-      await pags[0].locator("#btn-avancar").click();
-      await A.pausa(300);
-    }
+    await pags[0].locator("#btn-avancar").click();
+    await A.pausa(300);
     await foto(pags[4], "c14-revelacao-verdadeira-10");
     await pags[0].locator("#btn-avancar").click();
     await A.pausa(400);

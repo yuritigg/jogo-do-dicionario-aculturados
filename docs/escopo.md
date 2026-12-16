@@ -36,7 +36,7 @@ Tela inicial ──> Como jogar
               │                          │  todos votaram
               │                          v
               │                    Revelação, passo a passo (dono toca PRÓXIMO)
-              │                     1. votos  2. autores  3. verdadeira  4. pontos
+              │                     1. votos  2. autores + verdadeira  3. pontos
               │                          │
               │                          v
               └── PRÓXIMA RODADA ── Placar
@@ -90,7 +90,7 @@ Todas as telas são para **celular em pé**. Os botões têm pelo menos 52 px de
 ### 5. Sala de espera
 - **Fundo:** armários azuis.
 - **Topo:** o **código da sala** em letras recortadas, numa etiqueta presa com fita, com os botões **COMPARTILHAR** e **COPIAR LINK**.
-- **Lista de jogadores:** avatar, nome e, no dono, a coroa rabiscada. Quem acabou de entrar aparece com "pop". Contador "4 DE 10".
+- **Lista de jogadores:** avatar, nome e, no dono, a coroa por cima da foto. Quem acabou de entrar aparece com "pop". Contador "4 DE 10".
 - **Número de rodadas:** três botões **5**, **15** e **30**.
   - O dono escolhe; o padrão é 15.
   - Os outros veem a escolha, sem poder mudar.
@@ -101,7 +101,7 @@ Todas as telas são para **celular em pé**. Os botões têm pelo menos 52 px de
 - Botão **SAIR DA SALA** (pede confirmação). Se o dono sair, o próximo jogador vira dono.
 
 ### 6. Escrita
-- **Abertura da rodada:** a linha "RODADA 3 DE 15" e a **palavra** caindo em letras recortadas, grande. A palavra fica no alto da tela durante toda a fase.
+- **Abertura da rodada:** a linha "RODADA 3 DE 15" e a **palavra** caindo em letras recortadas, grande. A palavra fica no alto da tela durante toda a fase e é o único título da tela (a folha de escrita não tem título, para não confundir com a palavra).
 - **Campo de escrita:** tira de papel pautado; o texto aparece em maiúsculas enquanto o jogador digita, com o contador "47/120".
 - Botão **CONFIRMAR**, liberado com pelo menos 3 caracteres. Pede confirmação rápida no próprio botão ("CONFIRMAR? NÃO DÁ PARA MUDAR").
 - Depois de confirmar: o campo é trocado pela própria definição, já em maiúsculas, com o carimbo **"ENVIADA"**, e a mensagem "ESPERANDO OS OUTROS".
@@ -123,11 +123,10 @@ Todas as telas são para **celular em pé**. Os botões têm pelo menos 52 px de
 ### 8. Revelação
 A mesma cédula da votação, agora revelada **passo a passo**. O dono vê o botão **PRÓXIMO** no rodapé; os outros veem "AGUARDANDO ANA...". Todos os celulares mostram o mesmo passo ao mesmo tempo.
 
-1. **Votos:** os avatares de quem votou "colam" em cima de cada cartão, um por um.
-2. **Autores:** cada definição falsa ganha um risco vermelho de caneta e o carimbo **"MENTIRA DE BRUNO"**, com o avatar do autor. Definições iguais de dois jogadores mostram os dois.
-3. **Verdadeira:** a definição certa ganha o **círculo verde de caneta**, o carimbo **"VERDADEIRA"** e, embaixo, em máquina de escrever, a classe e o tema ("SUBSTANTIVO · OBJETOS E FERRAMENTAS").
-4. **Pontos da rodada:** a cédula dá lugar a um cartão por jogador, com as etiquetas que entram como carimbo: **"+2 ACERTOU"** e **"+1 ENGANOU"** (uma por voto recebido), e o total da rodada. Quem não fez ponto mostra "0". Quem ficou sem definição ou sem voto mostra "FICOU DE FORA".
-- No passo 4, o botão do dono vira **VER PLACAR**.
+1. **Votos:** as fotos de quem votou "colam" em cada cartão, lado a lado, numa linha só.
+2. **Autores e verdadeira, juntos:** cada definição falsa ganha um risco vermelho de caneta e o carimbo **"MENTIRA DE BRUNO"** na mesma linha das fotos dos votos. Ao mesmo tempo, a definição certa ganha o **círculo verde de caneta**, o carimbo **"VERDADEIRA"** e, embaixo, em máquina de escrever, a classe e o tema ("SUBSTANTIVO · OBJETOS E FERRAMENTAS"). Definições iguais de dois jogadores mostram os dois nomes.
+3. **Pontos da rodada:** a cédula dá lugar a um cartão por jogador, com as etiquetas que entram como carimbo: **"+2 ACERTOU"** e **"+1 ENGANOU ANA"** (com vários votos: **"+3 ENGANOU 3"** e os nomes embaixo), e o total da rodada. Quem não fez ponto mostra "0". Quem ficou sem definição ou sem voto mostra "FICOU DE FORA".
+- No passo 3, o botão do dono vira **VER PLACAR**.
 
 ### 9. Placar
 - Folha **PLACAR** com a linha "DEPOIS DA RODADA 3 DE 15".

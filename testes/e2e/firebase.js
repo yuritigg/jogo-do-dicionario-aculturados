@@ -61,7 +61,7 @@ const CELULAR = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, i
       if (r === 1) await carla.screenshot({ path: path.join(PASTA, "f01-votacao-firebase.png") });
       for (const p of todos) await A.votar(p);
       await A.esperarFase(ana, "revelacao");
-      for (let passo = 1; passo <= 4; passo++) {
+      for (let passo = 1; passo <= 3; passo++) {
         await ana.locator("#btn-avancar").click();
         await A.pausa(500);
       }
